@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21370080.svg)](https://doi.org/10.5281/zenodo.21370080)
+
 # Supplementary-material
 Supplementary R-code to "Structure without semantics: No evidence for bonobo compositionality in Berthet et al. (2025)": 
 1. 01_berthet_pipeline_randomized_data
